@@ -182,3 +182,98 @@ border-radius:20px;
 margin-bottom:30px;
 box-shadow:0 0 30px rgba(255,255,255,.2);
 }
+#themeBtn{
+position:fixed;
+top:20px;
+right:20px;
+padding:10px 15px;
+border:none;
+border-radius:10px;
+background:#000;
+color:#fff;
+cursor:pointer;
+font-size:15px;
+}
+
+.light{
+background:#fff;
+color:#000;
+}
+
+.light .card{
+background:#f3f3f3;
+color:#000;
+}
+
+.light #themeBtn{
+background:#000;
+color:#fff;
+}
+#themeBtn{
+position:fixed;
+top:20px;
+left:20px;
+width:50px;
+height:50px;
+border:none;
+border-radius:50%;
+background:#111;
+color:white;
+font-size:22px;
+cursor:pointer;
+}
+
+.light{
+background:white;
+color:black;
+}
+
+.light .card{
+background:#f3f3f3;
+color:black;
+}
+
+.light #themeBtn{
+background:black;
+color:white;
+}
+.light header{
+    background:#ffffff;
+    border-bottom:1px solid #ddd;
+}
+
+.light nav a{
+    color:#000;
+}
+
+.light .hero p{
+    color:#555;
+}
+
+.light .review{
+    background:#f3f3f3;
+    color:#000;
+}
+
+.light footer{
+    color:#555;
+    border-top:1px solid #ddd;
+}
+
+.light .btn{
+    background:#000;
+    color:#fff;
+}
+
+.light .btn:hover{
+    background:#222;
+}
+
+.light .card button{
+    background:#000;
+    color:#fff;
+}
+
+.light .card button:hover{
+    background:#222;
+}

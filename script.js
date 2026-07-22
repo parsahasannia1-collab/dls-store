@@ -1,14 +1,21 @@
-window.addEventListener("load", () => {
-    console.log("DLS STORE");
-});
+const themeBtn = document.getElementById("themeBtn");
 
-document.querySelectorAll(".card button").forEach(button => {
-    button.addEventListener("click", function () {
-        window.open("https://t.me/Parsal13", "_blank");
-    });
-});
+if(themeBtn){
+    themeBtn.onclick = function(){
 
-document.querySelector(".btn").addEventListener("click", function(e){
-    e.preventDefault();
-    window.open("https://t.me/Parsal13", "_blank");
+        document.body.classList.toggle("light");
+
+        if(document.body.classList.contains("light")){
+            themeBtn.innerHTML="☀️";
+        }else{
+            themeBtn.innerHTML="🌙";
+        }
+
+    };
+}
+
+document.querySelectorAll(".card button").forEach(btn=>{
+    btn.onclick=()=>{
+        window.open("https://t.me/Parsal13","_blank");
+    };
 });
