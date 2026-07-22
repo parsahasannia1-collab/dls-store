@@ -6,8 +6,9 @@ font-family:'Vazirmatn',sans-serif;
 }
 
 body{
-background:#0f0f0f;
+background:#111;
 color:#fff;
+transition:.4s;
 }
 
 header{
@@ -15,40 +16,56 @@ display:flex;
 justify-content:space-between;
 align-items:center;
 padding:20px 8%;
-background:#111;
+background:#000;
 position:sticky;
 top:0;
-border-bottom:1px solid #333;
+z-index:1000;
 }
 
 .logo{
-font-size:28px;
-font-weight:700;
+font-size:30px;
+font-weight:bold;
 }
 
 nav a{
 color:white;
 text-decoration:none;
 margin:0 12px;
-transition:.3s;
 }
 
 nav a:hover{
-color:#cfcfcf;
+color:#bbb;
+}
+
+#themeBtn{
+position:fixed;
+top:20px;
+left:20px;
+width:50px;
+height:50px;
+border:none;
+border-radius:50%;
+background:white;
+color:black;
+cursor:pointer;
+font-size:22px;
+z-index:999;
 }
 
 .hero{
-height:80vh;
-display:flex;
-flex-direction:column;
-justify-content:center;
-align-items:center;
 text-align:center;
-padding:20px;
+padding:60px 20px;
+}
+
+.banner{
+width:90%;
+max-width:900px;
+border-radius:20px;
+margin-bottom:30px;
 }
 
 .hero h1{
-font-size:52px;
+font-size:50px;
 margin-bottom:15px;
 }
 
@@ -59,9 +76,10 @@ margin-bottom:30px;
 }
 
 .btn{
+display:inline-block;
 background:white;
 color:black;
-padding:15px 40px;
+padding:15px 35px;
 text-decoration:none;
 border-radius:12px;
 font-weight:bold;
@@ -69,17 +87,17 @@ transition:.3s;
 }
 
 .btn:hover{
-background:#d9d9d9;
+transform:scale(1.05);
 }
 
 #services{
 padding:70px 8%;
 }
 
-#services h2{
+h2{
 text-align:center;
-font-size:36px;
 margin-bottom:40px;
+font-size:36px;
 }
 
 .cards{
@@ -89,17 +107,15 @@ gap:25px;
 }
 
 .card{
-background:#181818;
+background:#1c1c1c;
 padding:25px;
-border-radius:16px;
+border-radius:18px;
 text-align:center;
-border:1px solid #333;
 transition:.3s;
 }
 
 .card:hover{
 transform:translateY(-8px);
-border-color:white;
 }
 
 .card h3{
@@ -113,114 +129,19 @@ margin-bottom:20px;
 
 .card button{
 padding:12px 25px;
-background:white;
-color:black;
 border:none;
 border-radius:10px;
+background:white;
+color:black;
 cursor:pointer;
 font-weight:bold;
-}
-
-.reviews{
-padding:70px 8%;
-text-align:center;
-}
-
-.review{
-background:#181818;
-padding:25px;
-margin:20px auto;
-max-width:700px;
-border-radius:14px;
 }
 
 footer{
-padding:30px;
 text-align:center;
+padding:40px;
+margin-top:60px;
 border-top:1px solid #333;
-color:#999;
-}
-
-@media(max-width:768px){
-
-header{
-flex-direction:column;
-gap:15px;
-}
-
-.hero h1{
-font-size:34px;
-}
-
-nav{
-display:flex;
-flex-wrap:wrap;
-justify-content:center;
-}
-
-}
-.telegram-btn{
-position:fixed;
-bottom:20px;
-left:20px;
-background:#0088cc;
-color:#fff;
-padding:12px 18px;
-border-radius:50px;
-text-decoration:none;
-font-weight:bold;
-box-shadow:0 0 15px rgba(0,136,204,.5);
-}
-
-.telegram-btn:hover{
-background:#0099e6;
-}
-.banner{
-width:100%;
-max-width:900px;
-border-radius:20px;
-margin-bottom:30px;
-box-shadow:0 0 30px rgba(255,255,255,.2);
-}
-#themeBtn{
-position:fixed;
-top:20px;
-right:20px;
-padding:10px 15px;
-border:none;
-border-radius:10px;
-background:#000;
-color:#fff;
-cursor:pointer;
-font-size:15px;
-}
-
-.light{
-background:#fff;
-color:#000;
-}
-
-.light .card{
-background:#f3f3f3;
-color:#000;
-}
-
-.light #themeBtn{
-background:#000;
-color:#fff;
-}
-#themeBtn{
-position:fixed;
-top:20px;
-left:20px;
-width:50px;
-height:50px;
-border:none;
-border-radius:50%;
-background:#111;
-color:white;
-font-size:22px;
-cursor:pointer;
 }
 
 .light{
@@ -228,52 +149,34 @@ background:white;
 color:black;
 }
 
-.light .card{
-background:#f3f3f3;
+.light header{
+background:white;
+}
+
+.light nav a{
 color:black;
+}
+
+.light .card{
+background:#f2f2f2;
+color:black;
+}
+
+.light .card p{
+color:#444;
+}
+
+.light .btn{
+background:black;
+color:white;
+}
+
+.light .card button{
+background:black;
+color:white;
 }
 
 .light #themeBtn{
 background:black;
 color:white;
-}
-.light header{
-    background:#ffffff;
-    border-bottom:1px solid #ddd;
-}
-
-.light nav a{
-    color:#000;
-}
-
-.light .hero p{
-    color:#555;
-}
-
-.light .review{
-    background:#f3f3f3;
-    color:#000;
-}
-
-.light footer{
-    color:#555;
-    border-top:1px solid #ddd;
-}
-
-.light .btn{
-    background:#000;
-    color:#fff;
-}
-
-.light .btn:hover{
-    background:#222;
-}
-
-.light .card button{
-    background:#000;
-    color:#fff;
-}
-
-.light .card button:hover{
-    background:#222;
 }
