@@ -180,3 +180,36 @@ color:white;
 background:black;
 color:white;
 }
+.logo{
+display:flex;
+align-items:center;
+gap:12px;
+font-size:30px;
+font-weight:bold;
+}
+
+.logo img{
+width:55px;
+height:55px;
+border-radius:50%;
+object-fit:cover;
+box-shadow:0 0 15px rgba(255,255,255,.25);
+transition:.3s;
+}
+
+.logo img:hover{
+transform:rotate(8deg) scale(1.08);
+}
+
+.logo span{
+letter-spacing:1px;
+}
+footer a{
+color:#fff;
+text-decoration:none;
+font-weight:600;
+}
+
+footer a:hover{
+color:#58a6ff;
+}
